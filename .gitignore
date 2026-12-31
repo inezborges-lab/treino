@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.npm-cache/
+.inspect/
+*.tsbuildinfo
+.env*
+!.env.example
+data/exercises.raw.json
+movekit/
+public/movekit/
+.codex/*
+!.codex/config.toml
